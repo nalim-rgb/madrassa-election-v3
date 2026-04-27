@@ -693,8 +693,8 @@ function initAdmin() {
             let medalColor = index === 0 ? 'var(--accent)' : '#9ca3af';
             
             html += `
-                <div style="background:#111827; padding:1.5rem; border-radius:8px; display:flex; justify-content:space-between; align-items:center; border-left: 4px solid ${medalColor}; border: 1px solid #374151; border-left: 4px solid ${medalColor};">
-                    <span style="font-size:1.2rem; font-weight:800; color:#f9fafb;">${trophy}${candidate}</span>
+                <div style="background:#0a1628; padding:1.5rem; border-radius:8px; display:flex; justify-content:space-between; align-items:center; border: 1px solid #1e3a5f; border-left: 4px solid ${medalColor};">
+                    <span style="font-size:1.2rem; font-weight:800; color:#e2f4ff;">${trophy}${candidate}</span>
                     <span style="font-size:1.5rem; font-weight:800; color:${medalColor};">${v} Votes</span>
                 </div>
             `;
